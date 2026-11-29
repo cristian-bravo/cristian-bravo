@@ -1,50 +1,15 @@
 {
   "schema_version": 1,
   "username": "cristian-bravo",
-  "generated_at": "2026-11-28T20:11:05Z",
-  "date_from": "2025-11-23",
-  "date_to": "2026-11-28",
+  "generated_at": "2026-11-29T07:34:30Z",
+  "date_from": "2025-11-30",
+  "date_to": "2026-11-29",
   "total_contributions": 2725,
   "active_days": 289,
-  "last_30_days": 122,
+  "last_30_days": 119,
   "longest_streak": 225,
   "public_repos": 14,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1864,6 +1829,11 @@
       "date": "2026-11-28",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ],
   "recent_public_activity": [],
