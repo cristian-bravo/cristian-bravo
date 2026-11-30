@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "username": "cristian-bravo",
-  "generated_at": "2026-11-29T20:36:40Z",
+  "generated_at": "2026-11-30T08:32:08Z",
   "date_from": "2025-11-30",
-  "date_to": "2026-11-29",
+  "date_to": "2026-11-30",
   "total_contributions": 2727,
   "active_days": 290,
-  "last_30_days": 121,
+  "last_30_days": 118,
   "longest_streak": 226,
   "public_repos": 14,
   "days": [
@@ -1834,6 +1834,11 @@
       "date": "2026-11-29",
       "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0,
+      "level": 0
     }
   ],
   "recent_public_activity": [],
